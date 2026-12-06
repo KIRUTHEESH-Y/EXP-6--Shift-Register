@@ -20,8 +20,10 @@ else Q <= {Q[2:0], sin};   // shift left, sin enters at LSB
 Serial output: sout = Q[3]   (the bit about to be shifted out)
 
 ## Design / RTL Program
+<img width="1905" height="972" alt="verilog 6" src="https://github.com/user-attachments/assets/85e5f904-53dd-406e-98ed-3584cc5f39d3" />
 
-Testbench Program
+## Testbench Program
+<img width="1912" height="1010" alt="testbench 6" src="https://github.com/user-attachments/assets/ef7c1068-afc1-4acb-b7c2-2e23d94fbf0c" />
 
 
 
@@ -82,6 +84,7 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
+<img width="1896" height="1026" alt="experiment 6" src="https://github.com/user-attachments/assets/309176de-9c98-4e15-bf59-7c47368ff53a" />
 
 
 
